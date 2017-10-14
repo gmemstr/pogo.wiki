@@ -1,5 +1,3 @@
-# Custom CSS
-
 Pogo fully supports custom CSS themeing of the main client frontend through CSS classes. There are several classes to know with the default `index.html`.
 
 The custom CSS is not included in the admin interface, so only the stock CSS is available.
