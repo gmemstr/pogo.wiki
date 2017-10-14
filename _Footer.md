@@ -1,0 +1,1 @@
+Pogo is developed by Gabriel Simmer for [Git Galaxy](https://gitgalaxy.com) and is license under the GPLv3 license.
