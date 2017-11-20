@@ -1,5 +1,7 @@
 Pogo uses a json file for storing configuration values used throughout the app, and especially for the RSS feed. The RSS feed will automatically regenerate when the configuration file is changed. It is located in `assets/config/config.json`, where you will also find the SQLite3 file for login storage.
 
+### Configurable Parameters
+
 | Key | Default Value | What is? |
 | --- | ------------- | -------- |
 | Name | Pogo Test Feed | The name of your podcast |
